@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liqudty Code</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+:root { --bg-color:#080111; }
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  background:var(--bg-color);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body.lock-scroll {
+  height:100vh;
+  overflow:hidden;
+}
+
+.parallax-scene {
+  position:relative;
+  width:100%;
+  height:100vh;
+  overflow:hidden;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  visibility:hidden;
+  opacity:0;
+  transition:opacity 1.5s ease;
+}
+
+.gsap-ready .parallax-scene {
+  visibility:visible;
+  opacity:1;
+}
+
+.layer {
+  position:absolute;
+  inset:0;
+  display:flex;
+  pointer-events:none;
+}
+
+.sky { z-index:1; justify-content:center; align-items:center; }
+.sky img { width:120%; height:120%; object-fit:cover; }
+
+.porsche-text {
+  z-index:2;
+  justify-content:center;
+  align-items:center;
+  padding-bottom:2000px;
+}
+.porsche-text h1 {
+  font-family:Inter,sans-serif;
+  font-size:11.5vw;
+  letter-spacing:-0.5vw;
+  color:white;
+}
+
+.base-platform { z-index:3; justify-content:center; align-items:center; }
+.base-platform img { width:100%; height:100%; object-fit:cover; }
+
+.car-hero { z-index:4; justify-content:center; align-items:center; }
+.car-hero img { width:80vw; }
+
+.flower-left { z-index:5; justify-content:flex-start; align-items:flex-end; }
+.flower-left img { width:100vw; }
+
+.flower-right { z-index:6; justify-content:flex-end; align-items:flex-end; }
+.flower-right img { width:100vw; }
+
+.page2-content {
+  z-index:10;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  transform:translateY(100%);
+}
+
+.page2-inner {
+  max-width:900px;
+  text-align:center;
+  pointer-events:auto;
+}
+
+.page2-inner h2 {
+  font-family:Inter,sans-serif;
+  font-size:6vw;
+  color:white;
+  margin-bottom:20px;
+}
+
+.page2-inner p {
+  color:white;
+  opacity:.85;
+  margin-bottom:30px;
+}
+
+.social {
+  display:flex;
+  justify-content:center;
+  gap:24px;
+  margin-bottom:36px;
+}
+
+.social a {
+  font-size:28px;
+  color:white;
+  transition:.3s;
+}
+
+.social a:hover {
+  transform:scale(1.25);
+  color:#25D366;
+}
+
+.page2-button {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  background:#25D366;
+  color:black;
+  padding:14px 36px;
+  border-radius:999px;
+  font-weight:700;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+<section class="parallax-scene">
+
+  <div class="layer sky">
+    <img src="https://image2url.com/r2/default/images/1771865025210-d243df07-20f4-419a-a1b9-ff6b9f5adf79.png">
+  </div>
+
+  <div class="layer porsche-text">
+    <h1>Liqudty Code</h1>
+  </div>
+
+  <div class="layer base-platform">
+    <img src="https://image2url.com/r2/default/images/1771864765919-18a5b12b-6f35-4180-b5ac-e74631b97233.png">
+  </div>
+
+  <div class="layer car-hero">
+    <img src="https://image2url.com/r2/default/images/1771864629471-d4607342-0795-48a3-9a63-eee13b281f2d.png">
+  </div>
+
+  <div class="layer flower flower-left">
+    <img src="https://image2url.com/r2/default/images/1771865025210-d243df07-20f4-419a-a1b9-ff6b9f5adf79.png">
+  </div>
+
+  <div class="layer flower flower-right">
+    <img src="https://image2url.com/r2/default/images/1771865025210-d243df07-20f4-419a-a1b9-ff6b9f5adf79.png">
+  </div>
+
+  <div class="layer page2-content">
+    <div class="page2-inner">
+      <h2>Liqudty Code</h2>
+      <p>Komunitas resmi penyedia akses mirror trading all premium dengan kualitas terbaik.
+‎Dibuat untuk trader yang ingin mendapatkan keuntungan maksimal, update cepat, dan eksekusi presisi.
+‎Apa yang kamu dapatkan di sini?
+‎Full akses mirror realtime dari belasan mentor premium.</p>
+<h2>Sederhana dulu</h2>
+      <div class="social">
+        <a href="https://www.instagram.com/liquidty_code_ind?igsh=MTF1NXZva3JocG1lYQ==" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://tiktok.com/@USERNAME_TT" target="_blank"><i class="fab fa-tiktok"></i></a>
+      </div>
+
+      <a class="page2-button"
+         href="https://wa.me/628XXXXXXXXXX?text=Halo%20mau%20join%20Liqudty%20Code"
+         target="_blank">
+        <i class="fab fa-whatsapp"></i> JOIN
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+  document.body.classList.add("gsap-ready");
+});
+
+gsap.registerPlugin(ScrollTrigger);
+
+function disableScroll(){ document.body.classList.add("lock-scroll"); }
+function enableScroll(){
+  document.body.classList.remove("lock-scroll");
+  ScrollTrigger.refresh();
+}
+
+disableScroll();
+
+const smoothBrake = "power3.out";
+
+gsap.set(".sky",{scale:1.3});
+gsap.set(".base-platform",{scale:1.3});
+gsap.set(".porsche-text",{opacity:0,y:120});
+gsap.set(".car-hero",{y:-2300});
+gsap.set(".flower-left",{y:1000});
+gsap.set(".flower-right",{x:-350,y:1000,scale:1.6});
+
+const introTL = gsap.timeline({onComplete:enableScroll});
+
+introTL
+.to(".sky",{scale:1,duration:1.5},0)
+.to(".base-platform",{scale:1,duration:1.5},0)
+.to(".porsche-text",{opacity:1,y:120,duration:1.5,ease:smoothBrake},0)
+.to(".car-hero",{y:0,duration:1.5,ease:smoothBrake},0)
+.to(".flower-left",{y:100,duration:1.5},0)
+.to(".flower-right",{y:10,scale:1.6,duration:1.5},0);
+
+introTL.add(()=>{
+  gsap.timeline({
+    scrollTrigger:{
+      trigger:".parallax-scene",
+      start:"top top",
+      end:"+=200%",
+      scrub:1.5,
+      pin:true,
+      snap:{snapTo:1,duration:1}
+    }
+  })
+  .to(".flower-left,.flower-right",{y:-1500},0)
+  .to(".base-platform",{y:-1000},0)
+  .to(".car-hero",{y:-800,scale:0.8},0)
+  .to(".page2-content",{y:"0%"},0);
+});
+</script>
+</body>
+</html>
